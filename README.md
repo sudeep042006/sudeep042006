@@ -108,28 +108,10 @@ Just as I am — <b>SO-DEEP.</b>
 ### 🏅 Achievements & Milestones
 
 <blockquote>
-  <h3><b>🎓 Academic Excellence</b></h3>
-  🥇 <b>Rank:</b> <code>1st Rank</code> (3rd Semester CSBS)<br/>
-  📈 <b>Performance:</b> SGPA <b>9.13</b> &nbsp;•&nbsp; CGPA <b>8.33</b><br/>
-  <sub><i>"Dedicated to building strong academic and software engineering foundations."</i></sub>
-</blockquote>
-
-<blockquote>
   <h3><b>💻 Hackathons &amp; Coding</b></h3>
-  🥉 <b>Abhyudaya Hackathon (IIIT Nagpur):</b> <code>2nd Runner-Up</code><br/>
-  👥 <b>Team:</b> Co-founded Team <b>GhostCoders</b><br/>
   🔥 <b>Experience:</b> Participated in <b>12+ hackathons</b> nationwide<br/>
   <sub><i>"Grateful for sleepless coding nights spent collaborating with teammates to build real prototypes."</i></sub>
 </blockquote>
-
-<blockquote>
-  <h3><b>🎤 Music &amp; Creative Arts</b></h3>
-  🥈 <b>Sursargam Singing Competition:</b> <code>2nd Place</code> (2K25-26 Season)<br/>
-  🎵 <b>Artistry:</b> Classical &amp; modern vocal solo performance<br/>
-  <sub><i>"Believing musical expression and creativity deeply enrich engineering and logic."</i></sub>
-</blockquote>
-
----
 
 ### ⚔️ Tech Arsenal
 
