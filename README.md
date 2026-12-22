@@ -1,15 +1,11 @@
-<div align="center">
-
 <table>
 <tr>
-
-<!-- ── COMPARTMENT 1 : Photo ── -->
 <td align="center" valign="top" width="230">
 
-<br><br>
-<img src="https://res.cloudinary.com/dwji50nl9/image/upload/v1776704270/GOOD_t5bbqu.png?w=320&h=150&fit=crop&q=70" width="200" style="border-radius: 12px; border: 1px solid rgba(255,255,255,0.1);" alt="Cosmos" />
+<br/>
+<img src="https://res.cloudinary.com/dwji50nl9/image/upload/v1776704270/GOOD_t5bbqu.png?w=320&h=150&fit=crop&q=70" width="200" style="border-radius: 12px; border: 1px solid rgba(255,255,255,0.1);" alt="Laniakea" />
 
-<br><br>
+<br/><br/>
 <sub><i>
 The cosmic web of <b>Laniakea</b><br/>
 mirrors the neural networks<br/>
@@ -18,24 +14,124 @@ Everything is profound.<br/>
 Everything is deep.<br/><br/>
 Just as I am — <b>SO-DEEP.</b>
 </i></sub>
-</td>
 
-<!-- ── COMPARTMENT 2 : Info ── -->
+</td>
 <td valign="top" align="left">
 
-<img src="https://raw.githubusercontent.com/sudeep042006/sudeep042006/main/skills-anim.svg?v=5" width="100%" alt="Sudeep's Animated Terminal Profile Card" />
+```text
+sudeep042006@github
+------------------------------------------------------------
+Name       : Sudeep Kuralkar
+Status     : Backend Engineering Intern @ Incubein Foundation
+             Technical Head @ Ignite Forum (SVPCET)
+Education  : B.Tech CSBS @ SVPCET, Nagpur (CGPA 8.33 | '28)
+Location   : Nagpur, Maharashtra, India
+Tech Stuff : node.js, java, python, react, react native,
+             mongodb, redis, postgres, pytorch, docker
+Core       : dsa (java), system design, rag, computer vision
+Hobbies    : singing (classical & modern), hackathons, cosmos
+Uptime     : yes
+------------------------------------------------------------
+GitHub : @sudeep042006 | LinkedIn : /in/sudeep-kuralkar-20906525b | Email : sudeepkuralkar02@gmail.com
+```
 
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sudeep042006&bg_color=0f172a&color=38bdf8&line=38bdf8&point=38bdf8&area=true&hide_border=true" width="100%" alt="Sudeep's Activity Graph" />
+```text
+2024: started B.Tech CSBS, fell in love with Java, DSA & building things from scratch
+2025: joined Ignite Forum, shipped full-stack apps & 12+ hackathons with Team GhostCoders
+2026: leading teams @ Incubein & Ignite Forum, shipping AI pipelines, IVRs & distributed queues
+2027: scaling systems, breaking latency limits, still curious
+```
 
 </td>
 </tr>
 </table>
 
+**163-day LeetCode consistency streak, 12+ hackathons, and a backend engineer who also sings.**
+
 ---
 
-### 📈 GitHub Analytics & Real-Time Contributions
+### Projects
+
+```text
+mommenttum     — Productivity Tracker & Social Platform
+                 React, Node.js, MongoDB, Socket.io, AES-256
+                 LeetCode-style activity heatmap, public profile discovery, real-time
+                 Socket.io follow/updates, end-to-end AES-256 encrypted tasks.
+
+apsm           — Cross-Platform Analytics & Publishing Engine
+                 Node.js, Express, MongoDB, Redis, Upstash, Helmet
+                 Modular backend with async Redis/Upstash queues for 1-click
+                 cross-posting across 4 platforms in <20s.
+
+crop-analyzer  — Crop Disease Analyzer
+                 PyTorch, YOLOv11n, Python, OpenCV
+                 Computer vision pipeline trained on 13,000+ labeled images across
+                 24 crop varieties, achieving 85% accuracy.
+
+krishisetu     — Smart Agriculture Mobile App
+                 React Native, Node.js, MongoDB, Socket.io, Supabase
+                 <2s load time on 2G networks, role-based Supabase auth, real-time
+                 Socket.io chat connecting rural farmers directly with buyers.
+
+neurcall       — AI-Powered Multilingual IVR System
+                 Node.js, React, Twilio, AI APIs
+                 <500ms AI response latency, multilingual "Speak-Your-Issue" routing,
+                 and a PWA agent dashboard.
+
+askgenie       — Website-Specific AI Chatbot
+                 React, Gemini API, RAG, Vector Embeddings
+                 Automated webpage ingestion with 768-dimensional embeddings and
+                 dual-database semantic retrieval.
+
+bluecarbo      — Carbon Credit Market System
+                 React, Node.js, Supabase
+                 Connects afforestation/restoration NGOs with industries for verified
+                 carbon offsetting. (github.com/sudeep042006/BlueCarbo)
+```
+
+---
+
+### Experience & Leadership
+
+```text
+Backend Engineering Intern @ Incubein Foundation          2026 - Present
+  - Led a 7-member team building APSM (cross-platform analytics & publishing engine).
+  - Engineered secure Node.js backend with Redis job queues & Helmet API security.
+  - Automated background tasks with zero-downtime custom node-cron jobs.
+
+Technical Head @ Ignite Forum, SVPCET                     Oct 2026 - Present
+  - Spearheading technical initiatives, organizing tech events, and mentoring students.
+
+Technical Team Member @ Ignite Forum, SVPCET              Jul 2025 - May 2026
+  - Executed foundational technical initiatives and collaborative problem-solving.
+```
+
+---
+
+### Achievements
+
+```text
+Competitive Programming : 100+ problems on LeetCode | 163-day consistency streak | 128-day max streak
+Hackathons              : 2nd Runner-Up @ IIIT Nagpur Hackathon (Abhyudaya, 40+ teams) — Team GhostCoders
+                          Participated in 12+ hackathons nationwide
+Academics               : 1st Rank (3rd Sem CSBS) | SGPA 9.13 | CGPA 8.33
+Music & Arts            : 2nd Place @ Sursargam Singing Competition (2K25-26 Season)
+```
+
+---
+
+### Tech Stack
+
+```text
+Languages    : C, C++, Java, Python, JavaScript, SQL
+Frameworks   : Node.js, Express.js, FastAPI, React, React Native, n8n, PyTorch, OpenCV
+Data & Cloud : MongoDB, Supabase, MySQL, PostgreSQL, Redis, Upstash, Cloudinary
+Tools/DevOps : Git, GitHub, Docker, GitHub Actions, Vercel, Render
+AI & APIs    : RAG, Vector Embeddings, Gemini API, YOLOv11n, Twilio, REST APIs, PWA
+Core         : Data Structures & Algorithms (Java), OOP, DBMS, System Design, CI/CD, Computer Vision
+```
+
+---
 
 <div align="center">
   <table border="0" cellpadding="0" cellspacing="0" width="100%">
