@@ -1,6 +1,6 @@
 <div align="center">
   <h1>SUDEEP KURALKAR</h1>
-  <h3><b>Software Developer focused towards Backend, backed by AI</b></h3>
+  <h2><b>Software Developer focused towards Backend, backed by AI</b></h2>
 </div>
 
 <br/>
@@ -24,19 +24,17 @@ Just as I am — <b>SO-DEEP.</b>
 </td>
 <td valign="top" align="left">
 
-```text
-sudeep042006@github
-------------------------------------------------------------
+```yaml
+# sudeep042006@github
 Name       : Sudeep Kuralkar
 Role       : Software Developer focused towards Backend, backed by AI
 Focus      : Scalable Backends, Real-Time Systems,
              AI Integrations & Automations
 Location   : Nagpur, Maharashtra, India
 Status     : Open to SDE & Backend Engineering opportunities
-------------------------------------------------------------
-GitHub   : @sudeep042006
-LinkedIn : /in/sudeep-kuralkar-20906525b
-Email    : sudeepkuralkar02@gmail.com
+GitHub     : @sudeep042006
+LinkedIn   : /in/sudeep-kuralkar-20906525b
+Email      : sudeepkuralkar02@gmail.com
 ```
 
 ```text
