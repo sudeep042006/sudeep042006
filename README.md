@@ -1,6 +1,6 @@
 <div align="center">
   <h1>SUDEEP KURALKAR</h1>
-  <h3><b>Backend + AI Developer · Software &amp; Agentic Systems</b></h3>
+  <h3><b>Software Developer focused towards Backend, backed by AI</b></h3>
 </div>
 
 <br/>
@@ -28,9 +28,9 @@ Just as I am — <b>SO-DEEP.</b>
 sudeep042006@github
 ------------------------------------------------------------
 Name       : Sudeep Kuralkar
-Role       : Backend + AI Developer
-Focus      : Scalable Backends, Async Queues, Real-Time
-             Systems, AI + Agentic Integrations & Automations
+Role       : Software Developer focused towards Backend, backed by AI
+Focus      : Scalable Backends, Real-Time Systems,
+             AI Integrations & Automations
 Location   : Nagpur, Maharashtra, India
 Status     : Open to SDE & Backend Engineering opportunities
 ------------------------------------------------------------
@@ -57,7 +57,7 @@ What fascinates me about technology is how far we've come — from a single tran
 
 For me, software engineering has always been about more than just writing code. It's about solving real problems, improving efficiency, and building systems that make things possible.
 
-I started with full-stack development and gradually found my focus in **backend engineering**. I've built software across productivity, agriculture, social media automation, and **AI + Agentic systems** — working with asynchronous job queues, real-time communication, API security, and practical **AI integrations and automations**.
+I started with full-stack development and gradually found my focus in **backend engineering**. I've built software across productivity, agriculture, social media automation, and **AI** — working with background job processing, real-time communication, API security, and practical **AI integrations and automations**.
 
 With AI making code easier to generate, I believe the real value of an engineer lies in understanding the problem deeply, making sound architectural decisions, and shipping reliable software that creates real impact.
 
@@ -69,7 +69,7 @@ With AI making code easier to generate, I believe the real value of an engineer 
 ## Projects
 
 - **[Saransh](https://github.com/sudeep042006/Saransh)** — Azure-deployed AI Document Intelligence & hybrid RAG system (`FastAPI`, `Supabase pgvector`, `RapidOCR`, `Docker`) featuring page-level PDF triage, image pointers, `BGE-small` + RRF hybrid search, cross-document contradiction detection, Map-Reduce summarization, and strict bbox/row citation validation.
-- **APSM** — Cross-platform analytics & publishing engine with async Redis/Upstash job queues, Helmet API hardening, and zero-downtime `node-cron` workers; cross-posts across 4 platforms in `<20s`.
+- **APSM** — Cross-platform analytics & publishing engine built with Redis/Upstash background workers, Helmet API hardening, and zero-downtime `node-cron` scheduling; cross-posts across 4 platforms in `<20s`.
 - **Mommenttum** — Productivity tracker & social platform (**Web + Mobile App**) featuring end-to-end `AES-256` encrypted tasks, real-time `Socket.io` workflows, and activity heatmaps.
 - **AskGenie** — Website-specific RAG chatbot using automated webpage ingestion, `768-dim` vector embeddings, and dual-database semantic retrieval.
 - **[KrishiSetu](https://github.com/sudeep042006/KrishiSetu)** — Rural agriculture mobile app engineered for `<2s` load times on 2G networks, with role-based Supabase auth and real-time `Socket.io` chat.
