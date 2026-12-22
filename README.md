@@ -68,13 +68,12 @@ With AI making code easier to generate, I believe the real value of an engineer 
 
 ## Projects
 
+- **[Saransh](https://github.com/sudeep042006/Saransh)** — Azure-deployed AI Document Intelligence & hybrid RAG system (`FastAPI`, `Supabase pgvector`, `RapidOCR`, `Docker`) featuring page-level PDF triage, image pointers, `BGE-small` + RRF hybrid search, cross-document contradiction detection, Map-Reduce summarization, and strict bbox/row citation validation.
 - **APSM** — Cross-platform analytics & publishing engine with async Redis/Upstash job queues, Helmet API hardening, and zero-downtime `node-cron` workers; cross-posts across 4 platforms in `<20s`.
 - **Mommenttum** — Productivity tracker & social platform (**Web + Mobile App**) featuring end-to-end `AES-256` encrypted tasks, real-time `Socket.io` workflows, and activity heatmaps.
-- **NeurCall** — Multilingual AI-powered IVR pipeline (`<500ms` AI response latency) integrating Twilio voice routing with a PWA agent dashboard.
 - **AskGenie** — Website-specific RAG chatbot using automated webpage ingestion, `768-dim` vector embeddings, and dual-database semantic retrieval.
 - **[KrishiSetu](https://github.com/sudeep042006/KrishiSetu)** — Rural agriculture mobile app engineered for `<2s` load times on 2G networks, with role-based Supabase auth and real-time `Socket.io` chat.
 - **Crop Disease Analyzer** — Computer vision pipeline (`PyTorch`, `YOLOv11n`) trained on `13,000+` labeled images across 24 crop varieties (`85%` accuracy).
-- **[BlueCarbo](https://github.com/sudeep042006/BlueCarbo)** — End-to-end carbon credit market system connecting afforestation NGOs and industries for verified offsetting.
 
 ---
 
@@ -84,8 +83,8 @@ With AI making code easier to generate, I believe the real value of an engineer 
 | :--- | :--- |
 | **Languages** | Java, Python, JavaScript, C, C++, SQL |
 | **Backend & Systems** | Node.js, Express.js, FastAPI, Socket.io, Redis, Upstash, REST APIs, AES-256 |
-| **Data & Cloud** | PostgreSQL, MySQL, MongoDB, Supabase, Cloudinary |
-| **AI + Agentic & Automation** | Agentic Workflows, RAG, Vector Embeddings, Gemini API, PyTorch, YOLOv11n, OpenCV, Twilio, n8n |
+| **Data & Cloud** | PostgreSQL (`pgvector`), MySQL, MongoDB, Supabase, Azure, Cloudinary |
+| **AI + Agentic & Automation** | Agentic Workflows, Hybrid RAG (RRF), Vector Embeddings, RapidOCR, Gemini API, PyTorch, YOLOv11n, OpenCV, n8n |
 | **Mobile & Frontend** | React Native, React, PWA |
 | **Infra & Tooling** | Docker, GitHub Actions, CI/CD, Git, Vercel, Render |
 
