@@ -26,7 +26,7 @@ Just as I am — <b>SO-DEEP.</b>
 sudeep042006@github
 ------------------------------------------------------------
 Name       : Sudeep Kuralkar
-Title      : Backend Developer · Software Developer · Applied AI
+Role       : Backend Developer · Software Developer · Applied AI
 Focus      : Backend Systems, AI Integrations & Automations
 Location   : Nagpur, Maharashtra, India
 Status     : Open to SDE & Backend Engineering opportunities
@@ -61,7 +61,7 @@ With AI making code easier to generate, I believe the real value of an engineer 
 
 ---
 
-### Selected Projects
+### Projects
 
 - **APSM** — Cross-platform analytics & publishing engine with async Redis/Upstash job queues, Helmet API hardening, and zero-downtime `node-cron` workers; cross-posts across 4 platforms in `<20s`.
 - **Mommenttum** — Productivity tracker & social platform (**Web + Mobile App**) featuring end-to-end `AES-256` encrypted tasks, real-time `Socket.io` workflows, and activity heatmaps.
@@ -70,15 +70,6 @@ With AI making code easier to generate, I believe the real value of an engineer 
 - **[KrishiSetu](https://github.com/sudeep042006/KrishiSetu)** — Rural agriculture mobile app engineered for `<2s` load times on 2G networks, with role-based Supabase auth and real-time `Socket.io` chat.
 - **Crop Disease Analyzer** — Applied computer vision pipeline (`PyTorch`, `YOLOv11n`) trained on `13,000+` labeled images across 24 crop varieties (`85%` accuracy).
 - **[BlueCarbo](https://github.com/sudeep042006/BlueCarbo)** — End-to-end carbon credit market system connecting afforestation NGOs and industries for verified offsetting.
-
----
-
-### Highlights
-
-- **Problem Solving** — **208** problems solved on LeetCode (`163`-day consistency streak, `128`-day max streak).
-- **Hackathons** — `2nd Runner-Up` at IIIT Nagpur Hackathon (*40+ teams*) and `12+` hackathons participated nationwide.
-- **Academics** — `1st Rank` in 3rd Sem CSBS (`SGPA 9.13` · `CGPA 8.33`).
-- **Beyond Code** — `2nd Place` at Sursargam Singing Competition (*2K25–26*).
 
 ---
 
