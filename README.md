@@ -1,13 +1,15 @@
 <div align="center">
-  <img src="./header.svg" width="100%" alt="SUDEEP KURALKAR" />
+  <h1>SUDEEP KURALKAR</h1>
+  <h3><b>Backend-Focused Software Engineer · Applied AI &amp; Automation Systems</b></h3>
 </div>
+
+<br/>
 
 <table>
 <tr>
-<td align="center" valign="top" width="220">
+<td align="center" valign="top" width="280">
 
-<br/>
-<img src="https://res.cloudinary.com/dwji50nl9/image/upload/v1776704270/GOOD_t5bbqu.png?w=320&h=150&fit=crop&q=70" width="190" style="border-radius: 12px; border: 1px solid rgba(255,255,255,0.1);" alt="Laniakea" />
+<img src="https://res.cloudinary.com/dwji50nl9/image/upload/v1776704270/GOOD_t5bbqu.png" width="250" style="border-radius: 12px; border: 1px solid rgba(255,255,255,0.1);" alt="Laniakea" />
 
 <br/><br/>
 <sub><i>
@@ -26,12 +28,15 @@ Just as I am — <b>SO-DEEP.</b>
 sudeep042006@github
 ------------------------------------------------------------
 Name       : Sudeep Kuralkar
-Role       : Backend Developer · Software Developer · Applied AI
-Focus      : Backend Systems, AI Integrations & Automations
+Role       : Software & Backend Engineer (Applied AI)
+Focus      : Scalable Backends, Async Queues, Real-Time
+             Systems & Practical AI Integrations
 Location   : Nagpur, Maharashtra, India
 Status     : Open to SDE & Backend Engineering opportunities
 ------------------------------------------------------------
-GitHub : @sudeep042006 | LinkedIn : /in/sudeep-kuralkar-20906525b | Email : sudeepkuralkar02@gmail.com
+GitHub   : @sudeep042006
+LinkedIn : /in/sudeep-kuralkar-20906525b
+Email    : sudeepkuralkar02@gmail.com
 ```
 
 ```text
@@ -44,7 +49,7 @@ Ask why. Understand how. Build it. Break it. Learn. Build it better.
 
 ---
 
-### Who am I
+## Who am I
 
 Hey, I'm Sudeep.
 
@@ -61,7 +66,7 @@ With AI making code easier to generate, I believe the real value of an engineer 
 
 ---
 
-### Projects
+## Projects
 
 - **APSM** — Cross-platform analytics & publishing engine with async Redis/Upstash job queues, Helmet API hardening, and zero-downtime `node-cron` workers; cross-posts across 4 platforms in `<20s`.
 - **Mommenttum** — Productivity tracker & social platform (**Web + Mobile App**) featuring end-to-end `AES-256` encrypted tasks, real-time `Socket.io` workflows, and activity heatmaps.
@@ -73,7 +78,7 @@ With AI making code easier to generate, I believe the real value of an engineer 
 
 ---
 
-### Core Stack
+## Core Stack
 
 | Layer | Technologies |
 | :--- | :--- |
