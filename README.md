@@ -1,6 +1,6 @@
 <div align="center">
   <h1>SUDEEP KURALKAR</h1>
-  <h3><b>Backend-Focused Software Engineer · Applied AI &amp; Automation Systems</b></h3>
+  <h3><b>Backend + AI Developer · Software &amp; Agentic Systems</b></h3>
 </div>
 
 <br/>
@@ -28,9 +28,9 @@ Just as I am — <b>SO-DEEP.</b>
 sudeep042006@github
 ------------------------------------------------------------
 Name       : Sudeep Kuralkar
-Role       : Software & Backend Engineer (Applied AI)
+Role       : Backend + AI Developer
 Focus      : Scalable Backends, Async Queues, Real-Time
-             Systems & Practical AI Integrations
+             Systems, AI + Agentic Integrations & Automations
 Location   : Nagpur, Maharashtra, India
 Status     : Open to SDE & Backend Engineering opportunities
 ------------------------------------------------------------
@@ -57,7 +57,7 @@ What fascinates me about technology is how far we've come — from a single tran
 
 For me, software engineering has always been about more than just writing code. It's about solving real problems, improving efficiency, and building systems that make things possible.
 
-I started with full-stack development and gradually found my focus in **backend engineering**. I've built software across productivity, agriculture, social media automation, and **applied AI** — working with asynchronous job queues, real-time communication, API security, and practical **AI integrations and automations**.
+I started with full-stack development and gradually found my focus in **backend engineering**. I've built software across productivity, agriculture, social media automation, and **AI + Agentic systems** — working with asynchronous job queues, real-time communication, API security, and practical **AI integrations and automations**.
 
 With AI making code easier to generate, I believe the real value of an engineer lies in understanding the problem deeply, making sound architectural decisions, and shipping reliable software that creates real impact.
 
@@ -73,7 +73,7 @@ With AI making code easier to generate, I believe the real value of an engineer 
 - **NeurCall** — Multilingual AI-powered IVR pipeline (`<500ms` AI response latency) integrating Twilio voice routing with a PWA agent dashboard.
 - **AskGenie** — Website-specific RAG chatbot using automated webpage ingestion, `768-dim` vector embeddings, and dual-database semantic retrieval.
 - **[KrishiSetu](https://github.com/sudeep042006/KrishiSetu)** — Rural agriculture mobile app engineered for `<2s` load times on 2G networks, with role-based Supabase auth and real-time `Socket.io` chat.
-- **Crop Disease Analyzer** — Applied computer vision pipeline (`PyTorch`, `YOLOv11n`) trained on `13,000+` labeled images across 24 crop varieties (`85%` accuracy).
+- **Crop Disease Analyzer** — Computer vision pipeline (`PyTorch`, `YOLOv11n`) trained on `13,000+` labeled images across 24 crop varieties (`85%` accuracy).
 - **[BlueCarbo](https://github.com/sudeep042006/BlueCarbo)** — End-to-end carbon credit market system connecting afforestation NGOs and industries for verified offsetting.
 
 ---
@@ -85,7 +85,7 @@ With AI making code easier to generate, I believe the real value of an engineer 
 | **Languages** | Java, Python, JavaScript, C, C++, SQL |
 | **Backend & Systems** | Node.js, Express.js, FastAPI, Socket.io, Redis, Upstash, REST APIs, AES-256 |
 | **Data & Cloud** | PostgreSQL, MySQL, MongoDB, Supabase, Cloudinary |
-| **Applied AI & Automation** | RAG, Vector Embeddings, Gemini API, PyTorch, YOLOv11n, OpenCV, Twilio, n8n |
+| **AI + Agentic & Automation** | Agentic Workflows, RAG, Vector Embeddings, Gemini API, PyTorch, YOLOv11n, OpenCV, Twilio, n8n |
 | **Mobile & Frontend** | React Native, React, PWA |
 | **Infra & Tooling** | Docker, GitHub Actions, CI/CD, Git, Vercel, Render |
 
